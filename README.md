@@ -1,4 +1,4 @@
-# Proyecto Final – Data Analytics & Business Intelligence
+Data Analytics & Business Intelligence
 
 ## 📄 Descripción
 Este proyecto representa la culminación del **Bootcamp de Data Analytics – TripleTen (2024–2025)**.  
